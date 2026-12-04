@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home | Astra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<nav><a class="brand" href="home.html">Astra</a><a href="stars.html">Stars</a><a href="planets.html">Planets</a><a href="astronauts.html">Astronauts</a><a href="galaxies.html">Galaxies</a><a href="universe.html">Universe</a><span id="who"></span><button class="ghost" id="out">Log out</button></nav>
+<main>
+<div class="hero"><div><h1>A guided tour of everything above you.</h1><p>Stars, planets, the people who flew to space, galaxies, and the universe itself. Five stops, starting nearby.</p><a class="btn" href="stars.html">Start with the stars</a></div>
+<div class="sys" aria-hidden="true"><i class="sun"></i><b style="--r:40px;--t:5s;--c:#b5a99a"></b><b style="--r:62px;--t:8s;--c:#e8c88a"></b><b style="--r:88px;--t:12s;--c:#4d9bff"></b><b style="--r:116px;--t:18s;--c:#ff7a59"></b><b style="--r:148px;--t:30s;--c:#d9b38c"></b></div></div>
+
+<section><div class="sh"><h2>Choose a destination</h2></div><div class="gg"><a class="gcard" href="stars.html"><h3>Stars</h3><p>Five stars, from the Sun to Betelgeuse.</p></a><a class="gcard" href="planets.html"><h3>Planets</h3><p>All eight worlds, plus a weight calculator.</p></a><a class="gcard" href="astronauts.html"><h3>Astronauts</h3><p>Seven people and their first flights.</p></a><a class="gcard" href="galaxies.html"><h3>Galaxies</h3><p>Six galaxies, including our own.</p></a><a class="gcard" href="universe.html"><h3>Universe</h3><p>What it is made of and a Big Bang timeline.</p></a></div></section>
+<div class="pager"><span></span><span><a href="stars.html">Next: Stars</a></span></div>
+</main>
+<footer><p>Figures are rounded. Counts of moons and galaxies keep changing as telescopes improve.</p></footer>
+<script src="js/sky.js"></script><script src="js/common.js"></script>
+</body></html>
